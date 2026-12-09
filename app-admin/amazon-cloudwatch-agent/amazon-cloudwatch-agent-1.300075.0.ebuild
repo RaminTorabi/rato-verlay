@@ -1,7 +1,7 @@
 # Copyright 2026 Gentoo Authors
 # Distributed under the terms of the GNU General Public License v2
 
-# ebuild automatically verified at 2026-11-24
+# ebuild automatically verified at 2026-12-09
 EAPI=8
 
 inherit go-module systemd
@@ -17,7 +17,7 @@ RESTRICT="mirror network-sandbox"
 
 # The Go floor is the go line of upstream's go.mod. The daily bump raises
 # it from the new release's go.mod.
-BDEPEND=">=dev-lang/go-1.25.8"
+BDEPEND=">=dev-lang/go-1.26.0"
 
 RDEPEND="
 	sys-libs/glibc
