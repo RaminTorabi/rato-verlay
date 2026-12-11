@@ -46,17 +46,17 @@ app-metrics/victoria-metrics-cluster-bin
 # dev-util/claude-code-bin: oldest kept ebuild (the daily keeps the newest 5); unmask to pin it
 =dev-util/claude-code-bin-2.1.201
 # dev-util/claude-desktop-bin: oldest kept ebuild (the daily keeps the newest 5); unmask to pin it
-=dev-util/claude-desktop-bin-1.18286.0
+=dev-util/claude-desktop-bin-6.28899.6
 # dev-util/kiro-bin: oldest kept ebuild (the daily keeps the newest 5); unmask to pin it
 =dev-util/kiro-bin-1.5.49
 # dev-util/kiro-cli-bin: oldest kept ebuild (the daily keeps the newest 5); unmask to pin it
-=dev-util/kiro-cli-bin-3.8.1
+=dev-util/kiro-cli-bin-3.8.2
 # dev-util/kirocrew-bin: oldest kept ebuild (the daily keeps the newest 5); unmask to pin it
 =dev-util/kirocrew-bin-0.13.1-r1
 # net-fs/amazon-efs-utils-bin: oldest kept ebuild (the daily keeps the newest 5); unmask to pin it
 =net-fs/amazon-efs-utils-bin-3.1.1
 # net-misc/amazon-dcv-server-bin: oldest kept ebuild (the daily keeps the newest 5); unmask to pin it
-=net-misc/amazon-dcv-server-bin-2023.1.17701
+=net-misc/amazon-dcv-server-bin-2024.0.19030
 # net-misc/amazon-dcv-viewer-bin: oldest kept ebuild (the daily keeps the newest 5); unmask to pin it
 =net-misc/amazon-dcv-viewer-bin-2025.0.8846-r1
 # END retention floors
