@@ -8,5 +8,5 @@ LICENSE=Kiro-CLI-EULA
 RDEPEND=>=sys-libs/glibc-2.34
 RESTRICT=strip mirror bindist
 SLOT=0
-SRC_URI=https://prod.download.cli.kiro.dev/stable/3.9.0/kirocli-x86_64-linux.zip -> kiro-cli-bin-3.9.0.zip
-_md5_=40e58b97d9e75c2a05c8988a75e4d1c5
+SRC_URI=https://prod.download.cli.kiro.dev/stable/3.11.0/kirocli-x86_64-linux.zip -> kiro-cli-bin-3.11.0.zip
+_md5_=306615e22df04b40663d1468bd27543c
