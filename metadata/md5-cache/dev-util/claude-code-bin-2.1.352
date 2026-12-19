@@ -7,5 +7,5 @@ LICENSE=Anthropic-Claude-Terms
 RDEPEND=>=sys-libs/glibc-2.34
 RESTRICT=strip mirror bindist
 SLOT=0
-SRC_URI=https://downloads.claude.ai/claude-code-releases/2.1.325/linux-x64/claude -> claude-code-bin-2.1.325
-_md5_=d86affce54ccda9100b04feef58d977b
+SRC_URI=https://downloads.claude.ai/claude-code-releases/2.1.352/linux-x64/claude -> claude-code-bin-2.1.352
+_md5_=5943bf55183deb3328cf4ff8723ef33b
