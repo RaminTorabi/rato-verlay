@@ -46,13 +46,13 @@ app-metrics/victoria-metrics-cluster-bin
 # dev-util/claude-code-bin: oldest kept ebuild (the daily keeps the newest 5); unmask to pin it
 =dev-util/claude-code-bin-2.1.326
 # dev-util/claude-desktop-bin: oldest kept ebuild (the daily keeps the newest 5); unmask to pin it
-=dev-util/claude-desktop-bin-19.28495.1
+=dev-util/claude-desktop-bin-19.39161.1
 # dev-util/kiro-bin: oldest kept ebuild (the daily keeps the newest 5); unmask to pin it
 =dev-util/kiro-bin-1.7.25
 # dev-util/kiro-cli-bin: oldest kept ebuild (the daily keeps the newest 5); unmask to pin it
 =dev-util/kiro-cli-bin-3.11.0
 # dev-util/kirocrew-bin: oldest kept ebuild (the daily keeps the newest 5); unmask to pin it
-=dev-util/kirocrew-bin-0.14.1
+=dev-util/kirocrew-bin-0.14.2
 # net-fs/amazon-efs-utils-bin: oldest kept ebuild (the daily keeps the newest 5); unmask to pin it
 =net-fs/amazon-efs-utils-bin-3.3.5
 # net-misc/amazon-dcv-server-bin: oldest kept ebuild (the daily keeps the newest 5); unmask to pin it
