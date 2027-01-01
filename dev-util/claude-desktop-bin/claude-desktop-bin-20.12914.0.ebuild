@@ -1,7 +1,7 @@
 # Copyright 2026 Gentoo Authors
 # Distributed under the terms of the GNU General Public License v2
 
-# ebuild automatically verified at 2026-12-23
+# ebuild automatically verified at 2027-01-01
 EAPI=8
 
 inherit unpacker xdg
